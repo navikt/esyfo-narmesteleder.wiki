@@ -13,7 +13,7 @@ For å få lov til å registrere et system i Altinn må man autentisere seg med 
 For å hente et Maskinporten-token for `altinn:authentication/systemregister.write`-scopet trenger man først en Maskinporten-klient. I testmiljøet kan dette opprettes gjennom å logge inn på https://sjolvbetjening.test.samarbeid.digdir.no (velg "Med syntetisk organisasjon", logg inn med din personlige BankID-bruker) og opprette en klient med de scopene man trenger.
 
 > [!TIP]
-> Vi anbefaler å legge til alle de scopene man vil trenge når man først oppretter en Maskinporten-klient: `altinn:authentication/systemregister.write`, `altinn:authentication/systemuser.request.write`, `altinn:authentication/systemuser.request.read`, `nav:helseytelser/sykepenger`, `altinn:events.subscribe` og `digdir:dialogporten`.
+> Vi anbefaler å legge til alle de scopene man vil trenge når man først oppretter en Maskinporten-klient: `altinn:authentication/systemregister.write`, `altinn:authentication/systemuser.request.write`, `altinn:authentication/systemuser.request.read`, `nav:syfo/narmesteleder/lps`, `altinn:events.subscribe` og `digdir:dialogporten`.
 
 > [!TIP]
 > Huk av `Tilgjengelig for alle` for å finne scopet `nav:syfo/narmesteleder/lps` i selvbetjeningsportalen til Altinn.

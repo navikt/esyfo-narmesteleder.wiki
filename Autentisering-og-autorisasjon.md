@@ -3,7 +3,7 @@ Dette er en tilpasset utgave av [guiden på Altinn docs](https://docs.altinn.stu
 2. Opprette systembrukerforespørsel på vegne av sluttbrukeren.
 3. Autentisere seg som systembrukeren til sluttbrukeren.
 
-Alle disse tre stegene må utføres før et lønns- og personalsystem kan gjøre kall mot Nav sitt API for registrering av nærmeste leder. Steg 1 må gjøres én gang per lønns- og personalsystem, steg 2 må gjøres én gang per nye sluttbruker, mens steg 3 må gjøres hver gang lønns- og personalsystemet skal kalle sykepenger-APIet.
+Alle disse tre stegene må utføres før et lønns- og personalsystem kan gjøre kall mot Nav sitt API for registrering av nærmeste leder. Steg 1 må gjøres én gang per lønns- og personalsystem, steg 2 må gjøres én gang per nye sluttbruker, mens steg 3 må gjøres hver gang lønns- og personalsystemet skal kalle APIet.
 
 ## 1. Registrer systemet i Altinn
 Dette gjøres én gang per nye lønns- og personalsystem og kan derfor være enklest å gjøre fra Postman, CURL eller liknende.
@@ -128,9 +128,9 @@ Eksempel-request for opprettelse av systembrukerforespørsel i Nav sitt test-LPS
 ```
 
 ## 3. Autentiser med systembrukeren til sluttbrukeren
-Dette gjøres hver gang man vil gjøre kall til Nav sitt sykepenger-API (hvis man allerede har et gyldig systembrukertoken for sluttbrukeren man handler på vegne av, kan man bruke det helt til det utløper).
+Dette gjøres hver gang man vil gjøre kall til Nav sitt API for registrering av nærmeste leder (hvis man allerede har et gyldig systembrukertoken for sluttbrukeren man handler på vegne av, kan man bruke det helt til det utløper).
 
 For å hente et Maskinporten-token for systembrukeren, må man legge til en ekstra systembruker-claim når man henter tokenet med Maskinporten-klienten. Les mer om Maskinporten-token for systembruker i Digdir sin dokumentasjon [her](https://docs.digdir.no/docs/Maskinporten/maskinporten_func_systembruker). For å kunne kalle APIet for nærmeste leder må man hente ut token for scopet `nav:syfo/narmesteleder/lps`.
 
 > [!IMPORTANT]
-> NærmesteLeder-API-et godtar **kun** tokens med nøyaktig scope `nav:helseytelser/sykepenger`. Tokens med andre eller flere scopes avvises.
+> NærmesteLeder-API-et godtar **kun** tokens med nøyaktig scope `nav:syfo/narmesteleder/lps`. Tokens med andre eller flere scopes avvises.

@@ -7,7 +7,7 @@ Den kan bli vist i Altinn innboksen til virksomheten, eller hentet via Dialogpor
 
 Dialogporten er et system levert av Altinn. Dokumentasjon på det finner man [her](https://docs.altinn.studio/nb/dialogporten/reference/openapi).
 
-Flyten av API kall for å hente dialog-melding og deretter angi nærmesdteleder kan illustreres lik
+Flyten av API kall for å hente dialog-melding og deretter angi nærmeste leder kan illustreres lik
 <img alt="lps-request-diagram" src="https://github.com/navikt/esyfo-narmesteleder/blob/main/documentation/lps-request-diagram.png" />
 
 Swagger-dokumentasjonen for nærmesteleder-API finner du [her](https://esyfo-narmesteleder.ekstern.dev.nav.no/swagger).

@@ -145,7 +145,6 @@ Nå kan du opprette testpersoner som sykmeldte:
 
 I neste skjermbilde må du angi egenskaper for testpersonene. De tre obligatoriske feltene er:
 - Arbeidsforhold (Aa-register) – “Har arbeidsforhold”
-- A-ordningen (Inntektstub) – “Har inntekt”
 - Ny sykmelding – kryss av under «Sykdom og skade»
 
 
@@ -159,23 +158,6 @@ Klikk på "Videre"
 
 
 Under «Arbeidsforhold» angir du organisasjonsnummeret til underenheten der den sykmeldte har sitt arbeidsforhold. Velg yrke.
-
-Gå til seksjonen for "A-ordningen (Inntektstub)"
-
-
-
-<img width="1558" height="649" alt="Skjermbilde 2025-10-13 kl  16 08 03" src="https://github.com/user-attachments/assets/dea05bca-889f-4b37-89d0-321f6c03bdfd" />
-
-
-Under «A-ordningen (Inntektstub)»:
-- Velg år/måned for siste rapporterte inntekt (typisk gjeldende måned).
-- Angi hvor mange måneder bakover inntekten skal genereres (for eksempel 12 måneder).
-- (Valgfritt) angi rapporteringstidspunkt.
-- Velg “Skriv inn org.nr” og oppgi organisasjonsnummer.
-- Angi inntekt i “BELØP” (samme beløp for alle måneder du oppretter).
-- (Valgfritt) angi start/slutt for opptjening.
-
-
 
 
 

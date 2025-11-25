@@ -187,4 +187,4 @@ Sjekk at testpersonene er opprettet som forventet.
 - Finn sykmeldingen, fyll ut eventuelle egenmeldingsdager, velg riktig arbeidsgiver og send sykmeldingen
 - Er det allerede registrert en nærmeste leder for den sykmeldte, vil du få spørsmål om dette er riktig person. Velg "Nei", for å trigge en nytt behov for registrering av nærmeste leder.
 - Er ikke registrert en nærmeste leder fra før, vil det  bli opprettet et nytt behov automatisk.
-- Behovet vil nå være synlig i dialogporten for den aktuelle arbeidsgiveren.
+- Behovet vil nå bli synlig i dialogporten for den aktuelle arbeidsgiveren, innen 5 minutter.

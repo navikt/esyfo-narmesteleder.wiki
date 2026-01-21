@@ -10,7 +10,7 @@ Dialogporten er et system levert av Altinn. Dokumentasjon på det finner man [he
 Flyten av API kall for å hente dialog-melding og deretter angi nærmeste leder kan illustreres lik
 <img alt="lps-request-diagram" src="https://github.com/navikt/esyfo-narmesteleder/blob/main/documentation/lps-request-diagram.png" />
 
-Swagger-dokumentasjonen for nærmesteleder-API finner du [her](https://esyfo-narmesteleder.ekstern.dev.nav.no/swagger).
+Swagger-dokumentasjonen for nærmesteleder-API finner du [her](https://narmesteleder-api.nav.no/swagger).
 
 
 

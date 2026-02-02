@@ -71,7 +71,11 @@ Eksempel-request for registrering av system:
   ],
   "clientId": [
     "{{clientId}}"
-  ]
+  ],
+  "accessPackages": [
+    {
+      "urn": "urn:altinn:accesspackage:sykefravaer-personopplysninger-saerlig-kategori"
+    }
 }
 ```
 

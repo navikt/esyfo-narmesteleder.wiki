@@ -35,10 +35,10 @@ Eksempel-request for registrering av system:
     "id": "0192:{{systemLeverandoerOrgnr}}"
   },
   "name": {
-    "en": "ExampleSys",
+    "en": "ExampleSys"
   },
   "description": {
-    "en": "Example system description",
+    "en": "Example system description"
   },
   "rights": [
     {
@@ -76,6 +76,7 @@ Eksempel-request for registrering av system:
     {
       "urn": "urn:altinn:accesspackage:sykefravaer-personopplysninger-saerlig-kategori"
     }
+  ]
 }
 ```
 

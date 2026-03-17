@@ -168,6 +168,9 @@ Deretter går du til seksjonen for sykmelding:
 
 Legg inn en eller flere perioder som sykmeldingen gjelder for.
 
+Her kan det være lurt å sette lang varighet på sykmeldingen. En person må ha en aktiv sykmelding for å kunne få satt nærmeste leder og dermed være en relevant test bruker. Ved å sette lang varighet på sykmelding kan dere nyttegjøre dere av brukere lengre.
+Da kan dere for eksempel selv bryte kobling med API og dermed gjenskape behovet for å oppgi nærmeste leder.
+
 Klikk på "Videre"
 
 <img width="1558" height="1081" alt="Skjermbilde 2025-10-13 kl  16 14 54" src="https://github.com/user-attachments/assets/51ddbee9-66cb-4488-887c-2de9cc8ea2ff" />
